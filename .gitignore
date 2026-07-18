@@ -1,0 +1,77 @@
+# Unity generated directories and build output
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity generated IDE/project files
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.unityproj
+*.suo
+*.tmp
+*.unitypackage
+
+# CMake / C++ build products
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+Testing/
+Makefile
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+*.d
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+out/
+bin/
+
+# IDE settings (keep extension recommendations only)
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+.idea/
+
+# Local credentials and vendor SDK material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+secrets/
+local/
+third_party/SmartSpectra/
+
+# Local captures / personal data
+*.mp4
+*.mov
+*.avi
+*.wav
+*.webm
+*.pcap
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
